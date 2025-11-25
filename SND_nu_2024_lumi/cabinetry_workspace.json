@@ -1,0 +1,229 @@
+{
+    "channels": [
+        {
+            "name": "Signal_region",
+            "samples": [
+                {
+                    "data": [
+                        0.01,
+                        0.01733333333333333,
+                        0.03933333333333335,
+                        0.01866666666666666,
+                        0.06000000000000011
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.0025819888974716113,
+                                0.0033993463423951896,
+                                0.005120763831912405,
+                                0.003527668414752787,
+                                0.006324555320336764
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Signal_norm",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale",
+                            "type": "normfactor"
+                        }
+                    ],
+                    "name": "NueSignal"
+                },
+                {
+                    "data": [
+                        0.017999999999999995,
+                        0.007333333333333335,
+                        0.011999999999999999,
+                        0.006666666666666668,
+                        0.0013333333333333333
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.0034641016151377543,
+                                0.0022110831935702666,
+                                0.00282842712474619,
+                                0.0021081851067789193,
+                                0.0009428090415820634
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NCBackground"
+                },
+                {
+                    "data": [
+                        0.004,
+                        0.002,
+                        0.0013333333333333333,
+                        0.0,
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.001632993161855452,
+                                0.0011547005383792514,
+                                0.0009428090415820634,
+                                0.0,
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NumuBackground"
+                },
+                {
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "NutauSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NutauBackground"
+                },
+                {
+                    "data": [
+                        0.000848254085021277,
+                        1.0531405643733851e-05,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                5.1420494348311105e-05,
+                                5.308790209802245e-06,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "HadronSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "HadronBackground"
+                }
+            ]
+        }
+    ],
+    "measurements": [
+        {
+            "config": {
+                "parameters": [
+                    {
+                        "bounds": [
+                            [
+                                0,
+                                10
+                            ]
+                        ],
+                        "inits": [
+                            1
+                        ],
+                        "name": "Signal_norm"
+                    },
+                    {
+                        "bounds": [
+                            [
+                                0,
+                                1000
+                            ]
+                        ],
+                        "fixed": true,
+                        "inits": [
+                            118.6
+                        ],
+                        "name": "Luminosity_Scale"
+                    }
+                ],
+                "poi": "Signal_norm"
+            },
+            "name": "SND_0mu_PRL"
+        }
+    ],
+    "observations": [
+        {
+            "data": [
+                4.0,
+                2.0,
+                2.0,
+                1.0,
+                0.0
+            ],
+            "name": "Signal_region"
+        }
+    ],
+    "version": "1.0.0"
+}

@@ -1,0 +1,179 @@
+{
+    "channels": [
+        {
+            "name": "Signal_region",
+            "samples": [
+                {
+                    "data": [
+                        1.0968159999999993,
+                        1.0054146666666661,
+                        1.2339179999999992,
+                        2.6049380000000006
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.2238866284767062,
+                                0.21435512716777064,
+                                0.23746762981930825,
+                                0.3450324669148299
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Signal_norm",
+                            "type": "normfactor"
+                        }
+                    ],
+                    "name": "NueSignal"
+                },
+                {
+                    "data": [
+                        0.9140133333333329,
+                        0.31990466666666667,
+                        0.22850333333333334,
+                        0.137102
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.2043795945674508,
+                                0.12091259874985916,
+                                0.10218979728372539,
+                                0.07915587660643608
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NCBackground"
+                },
+                {
+                    "data": [
+                        0.137102,
+                        0.04570066666666667,
+                        0.18280266666666667,
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.07915587660643608,
+                                0.04570066666666667,
+                                0.09140133333333333,
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NumuBackground"
+                },
+                {
+                    "data": [
+                        0.0,
+                        0.0,
+                        0.0,
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.0,
+                                0.0,
+                                0.0,
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "NutauSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NutauBackground"
+                },
+                {
+                    "data": [
+                        0.000848254085021277,
+                        1.0531405643733851e-05,
+                        0.0,
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                5.1420494348311105e-05,
+                                5.308790209802245e-06,
+                                0.0,
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "HadronSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "HadronBackground"
+                }
+            ]
+        }
+    ],
+    "measurements": [
+        {
+            "config": {
+                "parameters": [
+                    {
+                        "inits": [
+                            1
+                        ],
+                        "name": "Signal_norm"
+                    }
+                ],
+                "poi": "Signal_norm"
+            },
+            "name": "SND_0mu_PRL"
+        }
+    ],
+    "observations": [
+        {
+            "data": [
+                4.0,
+                2.0,
+                2.0,
+                1.0
+            ],
+            "name": "Signal_region"
+        }
+    ],
+    "version": "1.0.0"
+}

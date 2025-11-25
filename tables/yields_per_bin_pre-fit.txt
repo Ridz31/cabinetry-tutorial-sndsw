@@ -1,0 +1,9 @@
+sample            Signal_region
+                  bin 1
+----------------  ---------------
+HadronBackground  0.00 ± 0.00
+NumuBackground    0.00 ± 0.00
+NutauBackground   0.00 ± 0.00
+Signal            0.46 ± 0.03
+total             0.46 ± 0.03
+data              7.00

@@ -1,0 +1,81 @@
+# This configuration reproduces the PRL result. There is a slight difference in the expected significance due to the scaling of the NC component of the signal to account for the excess seen in the numu analysis. This does not affect the observed significance.
+
+General:
+  Measurement: "SND_0mu_PRL"
+  POI: "Signal_norm"
+  HistogramFolder: "histograms"
+  InputPath: "/Users/riddhibiswas/Program/SND_nue_stat/input/{SamplePath}"
+
+  Fixed:
+    - Name: "Luminosity_Scale" # Must match the NormFactor name
+      Value: 118.6  # Set this to the desired luminosity scale ###CHANGE HERE###
+Regions:
+  - Name: "Signal_region"
+    Variable: "dens_sel"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000)"
+    Binning: [11000, 14000, 17000, 21000, 25000, 40000]
+
+Samples:
+  - Name: "Data"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_data.root"
+    Data: True
+  - Name: "NueSignal"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_nu_2024_lumi.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & ((cc == 1) & (abs(pdg) == 12))"
+  - Name: "NCBackground"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_nu_2024_lumi.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (cc == 0)"
+  - Name: "NumuBackground"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_nu_2024_lumi.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (((cc == 1) & (abs(pdg) == 14)))"
+  - Name: "NutauBackground"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_nu_2024_lumi.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & ((cc == 1) & (abs(pdg) == 16))"
+  - Name: "HadronBackground"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_hadron.root"
+    Weight: "weight"
+
+Systematics:
+  - Name: "NumuCCSyst"
+    Up:
+      Normalization: 0.182
+    Down:
+      Normalization: 0.182
+    Type: "Normalization"
+    Samples: ["NumuBackground", "NCBackground"]
+  - Name: "HadronSyst"
+    Up:
+      Normalization: 1.0
+    Down:
+      Normalization: 1.0
+    Type: "Normalization"
+    Samples: "HadronBackground"
+  - Name: "NutauSyst"
+    Up:
+      Normalization: 1.0
+    Down:
+      Normalization: 1.0
+    Type: "Normalization"
+    Samples: "NutauBackground"
+
+NormFactors:
+  - Name: "Signal_norm"
+    Samples: "NueSignal"
+    Nominal: 1
+    Bounds: [0, 10]
+  - Name: "Luminosity_Scale"
+    Samples: ["NueSignal", "NCBackground", "NumuBackground", "NutauBackground"]
+    # Nominal is the desired scale factor (e.g., 68.55 fb^-1 / 1 fb^-1)
+    Nominal: 118.6 ###CHANGE HERE###
+    Bounds: [0, 1000]
+  

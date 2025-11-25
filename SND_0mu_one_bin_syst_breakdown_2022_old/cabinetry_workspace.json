@@ -1,0 +1,129 @@
+{
+    "channels": [
+        {
+            "name": "Signal_region",
+            "samples": [
+                {
+                    "data": [
+                        6.3512501499995295
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.10432935217768721
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Signal_norm",
+                            "type": "normfactor"
+                        }
+                    ],
+                    "name": "Signal"
+                },
+                {
+                    "data": [
+                        0.29627670418848123
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.029052321078461982
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.179,
+                                "lo": 0.821
+                            },
+                            "name": "BackgroundSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NumuBackground"
+                },
+                {
+                    "data": [
+                        0.001713775
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.001713775
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.179,
+                                "lo": 0.821
+                            },
+                            "name": "BackgroundSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NutauBackground"
+                },
+                {
+                    "data": [
+                        0.0008587854906650109
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                5.1693814838105973e-05
+                            ],
+                            "name": "staterror_Signal_region",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.179,
+                                "lo": 0.821
+                            },
+                            "name": "BackgroundSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "HadronBackground"
+                }
+            ]
+        }
+    ],
+    "measurements": [
+        {
+            "config": {
+                "parameters": [
+                    {
+                        "bounds": [
+                            [
+                                0,
+                                10
+                            ]
+                        ],
+                        "inits": [
+                            1
+                        ],
+                        "name": "Signal_norm"
+                    }
+                ],
+                "poi": "Signal_norm"
+            },
+            "name": "SND_0mu_PRL"
+        }
+    ],
+    "observations": [
+        {
+            "data": [
+                9.0
+            ],
+            "name": "Signal_region"
+        }
+    ],
+    "version": "1.0.0"
+}
