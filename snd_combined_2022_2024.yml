@@ -1,0 +1,145 @@
+# Configuration file for SND 0mu combined analysis 2022-2024
+
+General:
+  Measurement: "SND_0mu_PRL"
+  POI: "Signal_norm"
+  HistogramFolder: "histograms/" # output histograms folder
+  InputPath: "/Users/riddhibiswas/Program/SND_nue_stat/SND_combined_2022_2024/input/{RegionPath}/{SamplePath}/"
+  #VariationPath: "/Users/riddhibiswas/Program/SND_nue_stat/SND_combined_2022_2024/input/{RegionPath}/{VariationPath}/"
+
+  Fixed:
+    - Name: "Luminosity_Scale_2022" # Must match the NormFactor name
+      Value: 68.55  # Set this to the desired luminosity scale for 2022
+    - Name: "Luminosity_Scale_2024" # Must match the NormFactor name
+      Value: 118.6  # Set this to the desired luminosity scale for 2024
+
+Regions:
+  - Name: "Signal_region_2022"
+    RegionPath: "2022"
+    Variable: "dens_sel"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000)"
+    Binning: [11000, 14000, 17000, 20000, 23000, 40000]
+  - Name: "Signal_region_2024"
+    RegionPath: "2024"
+    Variable: "dens_sel"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000)"
+    Binning: [11000, 14000, 17000, 20000, 23000, 40000]
+
+Samples:
+  # Data and HadronBackground must be assigned to ALL regions they are used in.
+  # The HadronBackground was missing a Regions list.
+
+  - Name: "Data"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_data.root"
+    Data: True
+
+  - Name: "HadronBackground"
+    Tree: "snd_0mu_summaryTree"
+    SamplePath: "snd_0mu_summaryTree_hadron.root"
+    Weight: "weight"
+
+  - Name: "Signal"
+    Tree: "snd_0mu_summary"
+    SamplePath: "snd_0mu_summaryTree_nu.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & ((cc == 0) | ((cc == 1) & (abs(pdg) == 12)) | ((cc == 1) & (abs(pdg) == 16) & (oneMu == 0)))"
+
+  - Name: "NumuBackground"
+    Tree: "snd_0mu_summary"
+    SamplePath: "snd_0mu_summaryTree_nu.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (((cc == 1) & (abs(pdg) == 14)))"
+  
+  - Name: "NutauBackground"
+    Tree: "snd_0mu_summary"
+    SamplePath: "snd_0mu_summaryTree_nu.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (((cc == 1) & (abs(pdg) == 16) & (oneMu == 1)))"    
+  
+  - Name : NCBackground
+    Tree: "snd_0mu_summary"
+    SamplePath: "snd_0mu_summaryTree_nu.root"
+    Weight: "weight"
+    Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (cc == 0)"
+
+Systematics:
+  - Name: "B_125_175_GeV_Syst"
+    Up:
+      SamplePath: "snd_0mu_summaryTree_nu.root"
+      Tree: "dens_sel_e_125_175_up"
+      Weight: "weight"
+      Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & ((cc == 0) | ((cc == 1) & (abs(pdg) == 12)) | ((cc == 1) & (abs(pdg) == 16) & (oneMu == 0)))"
+    Down:
+      SamplePath: "snd_0mu_summaryTree_nu.root"
+      Tree: "dens_sel_e_125_175_down"
+      Weight: "weight"
+      Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & ((cc == 0) | ((cc == 1) & (abs(pdg) == 12)) | ((cc == 1) & (abs(pdg) == 16) & (oneMu == 0)))"
+    Type: "NormPlusShape"
+    Samples: "Signal"
+  - Name: "B_p_140_240_GeV_Syst"
+    Up:
+      SamplePath: "snd_0mu_summaryTree_nu.root"
+      Tree: "dens_sel_p_140_240_up"
+      Weight: "weight"
+      Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (((cc == 1) & (abs(pdg) == 14)))| (cc == 0)"
+    Down:
+      SamplePath: "snd_0mu_summaryTree_nu.root"
+      Tree: "dens_sel_p_140_240_down"
+      Weight: "weight"
+      Filter: "(dens_sel2 >= 20) & (dens_sel > 11000) & (((cc == 1) & (abs(pdg) == 14)))| (cc == 0)"
+    Type: "NormPlusShape"
+    Samples: ["NumuBackground", "NCBackground"]
+  - Name: "s_systematic_electron"
+    Up:
+      Normalization: 1
+    Down:
+      Normalization: 1
+    Type: "NormPlusShape"
+    Samples: "Signal"
+  - Name: "s_systematic_pion"
+    Up:
+      Normalization: 1
+    Down:
+      Normalization: 1
+    Type: "NormPlusShape"
+    Samples: ["NumuBackground", "NCBackground"]
+  - Name: "NumuCCSyst"
+    Up:
+      Normalization: 0.182
+    Down:
+      Normalization: 0.182
+    Type: "Normalization"
+    Samples: ["NumuBackground", "NCBackground"]
+  - Name: "HadronSyst"
+    Up:
+      Normalization: 1.0
+    Down:
+      Normalization: 1.0
+    Type: "Normalization"
+    Samples: "HadronBackground"
+  - Name: "NutauSyst"
+    Up:
+      Normalization: 1.0
+    Down:
+      Normalization: 1.0
+    Type: "Normalization"
+    Samples: "NutauBackground"
+
+NormFactors:
+  - Name: "Signal_norm"
+    Samples: "Signal" 
+    Nominal: 1
+    Bounds: [0, 10]
+  - Name: "Luminosity_Scale_2022"
+    Samples: ["Signal", "Data", "HadronBackground", "NCBackground", "NumuBackground", "NutauBackground"]
+     # Nominal is the desired scale factor (e.g., 68.55 fb^-1 / 1 fb^-1)
+    Regions: ["Signal_region_2022"]
+    Nominal: 68.55
+    Bounds: [0, 10000]
+  - Name: "Luminosity_Scale_2024"
+    Regions: ["Signal_region_2024"]
+     # Nominal is the desired scale factor (e.g., 118.6 fb^-1 / 1 fb^-1)
+    Samples: ["Signal", "Data", "HadronBackground", "NCBackground", "NumuBackground", "NutauBackground"]
+    Nominal: 118.6
+    Bounds: [0, 10000]
