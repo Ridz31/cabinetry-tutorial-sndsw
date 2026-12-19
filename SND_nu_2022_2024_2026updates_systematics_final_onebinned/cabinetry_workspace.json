@@ -1,0 +1,639 @@
+{
+    "channels": [
+        {
+            "name": "Signal_region_2022",
+            "samples": [
+                {
+                    "data": [
+                        0.0008587854906650109
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                5.1693814838105973e-05
+                            ],
+                            "name": "staterror_Signal_region_2022",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2022",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "HadronSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "HadronBackground"
+                },
+                {
+                    "data": [
+                        0.92645493010059
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.06533647069779779
+                            ],
+                            "name": "staterror_Signal_region_2022",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Signal_norm",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2022",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_0_75_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_75_125_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_125_175_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_175_225_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_225_275_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_275_infGeV_Syst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "Signal"
+                },
+                {
+                    "data": [
+                        0.31857720389962196
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.04221921356782687
+                            ],
+                            "name": "staterror_Signal_region_2022",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2022",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 0.9818393032731566
+                            },
+                            "name": "B_p_0_100_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_100_140_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_140_180_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_180_240_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_240_300_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_300_inf_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NumuBackground"
+                },
+                {
+                    "data": [
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region_2022",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2022",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "NutauSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NutauBackground"
+                },
+                {
+                    "data": [
+                        2.6275145090185106
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.11392217450880192
+                            ],
+                            "name": "staterror_Signal_region_2022",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2022",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.001857576330303,
+                                "lo": 0.9978279492303859
+                            },
+                            "name": "B_p_0_100_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_100_140_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_140_180_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 0.9959399970649022
+                            },
+                            "name": "B_p_180_240_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_240_300_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 0.9965426570057058
+                            },
+                            "name": "B_p_300_inf_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NCBackground"
+                }
+            ]
+        },
+        {
+            "name": "Signal_region_2024",
+            "samples": [
+                {
+                    "data": [
+                        0.0008587854906650109
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                5.1693814838105973e-05
+                            ],
+                            "name": "staterror_Signal_region_2024",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2024",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "HadronSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "HadronBackground"
+                },
+                {
+                    "data": [
+                        1.2056795901153237
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.08573012585064355
+                            ],
+                            "name": "staterror_Signal_region_2024",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Signal_norm",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2024",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 0.9938504973810494
+                            },
+                            "name": "B_0_75_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_75_125_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_125_175_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_175_225_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_225_275_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_275_infGeV_Syst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "Signal"
+                },
+                {
+                    "data": [
+                        0.45021565444767475
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.05980130667099491
+                            ],
+                            "name": "staterror_Signal_region_2024",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2024",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_0_100_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_100_140_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_140_180_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_180_240_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_240_300_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_300_inf_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NumuBackground"
+                },
+                {
+                    "data": [
+                        0.0
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.0
+                            ],
+                            "name": "staterror_Signal_region_2024",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2024",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 2.0,
+                                "lo": 2.0
+                            },
+                            "name": "NutauSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NutauBackground"
+                },
+                {
+                    "data": [
+                        3.893420859298203
+                    ],
+                    "modifiers": [
+                        {
+                            "data": [
+                                0.1606658216893702
+                            ],
+                            "name": "staterror_Signal_region_2024",
+                            "type": "staterror"
+                        },
+                        {
+                            "data": null,
+                            "name": "Luminosity_Scale_2024",
+                            "type": "normfactor"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0017024571088606,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_0_100_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_100_140_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_140_180_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 0.9983854257921437
+                            },
+                            "name": "B_p_180_240_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 1.0
+                            },
+                            "name": "B_p_240_300_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.0,
+                                "lo": 0.9988465264292341
+                            },
+                            "name": "B_p_300_inf_GeV_Syst",
+                            "type": "normsys"
+                        },
+                        {
+                            "data": {
+                                "hi": 1.182,
+                                "lo": 1.182
+                            },
+                            "name": "NumuCCSyst",
+                            "type": "normsys"
+                        }
+                    ],
+                    "name": "NCBackground"
+                }
+            ]
+        }
+    ],
+    "measurements": [
+        {
+            "config": {
+                "parameters": [
+                    {
+                        "bounds": [
+                            [
+                                0,
+                                10
+                            ]
+                        ],
+                        "inits": [
+                            1
+                        ],
+                        "name": "Signal_norm"
+                    },
+                    {
+                        "bounds": [
+                            [
+                                0,
+                                10000
+                            ]
+                        ],
+                        "fixed": true,
+                        "inits": [
+                            1
+                        ],
+                        "name": "Luminosity_Scale_2022"
+                    },
+                    {
+                        "bounds": [
+                            [
+                                0,
+                                10000
+                            ]
+                        ],
+                        "fixed": true,
+                        "inits": [
+                            1
+                        ],
+                        "name": "Luminosity_Scale_2024"
+                    }
+                ],
+                "poi": "Signal_norm"
+            },
+            "name": "SND_0mu_PRL"
+        }
+    ],
+    "observations": [
+        {
+            "data": [
+                9.0
+            ],
+            "name": "Signal_region_2022"
+        },
+        {
+            "data": [
+                10.0
+            ],
+            "name": "Signal_region_2024"
+        }
+    ],
+    "version": "1.0.0"
+}
