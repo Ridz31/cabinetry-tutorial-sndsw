@@ -1,0 +1,10 @@
+sample            Signal_region_2022    Signal_region_2024
+                  bin 1                 bin 1
+----------------  --------------------  --------------------
+HadronBackground  0.00 ± 0.00           0.00 ± 0.00
+NCBackground      2.63 ± 0.09           3.89 ± 0.13
+NumuBackground    0.32 ± 0.01           0.45 ± 0.02
+NutauBackground   0.00 ± 0.00           0.00 ± 0.00
+Signal            0.93 ± 0.03           1.21 ± 0.04
+total             3.87 ± 0.14           5.55 ± 0.19
+data              9.00                  10.00
